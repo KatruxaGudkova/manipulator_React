@@ -1,0 +1,25 @@
+.app {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #353535;
+  background-image: url("/img/1.png"), url("/img/2.png"), url("/img/3.png"),
+    url("/img/5.png"), url("/img/6.png");
+  background-position: right top, left bottom, top left, top center,
+    bottom center;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+  background-size: auto, auto, auto, auto, auto;
+  padding: 20px;
+  box-sizing: border-box;
+  gap: 40px;
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
